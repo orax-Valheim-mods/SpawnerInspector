@@ -710,24 +710,24 @@ namespace SpawnerInspector
             SpawnZoneLine = Config.Bind(
                 "Text",
                 "Spawn zone line",
-                "Spawn zone: Ø {zone:F1} m, flat at Y {Y:F1}  |  "
+                "Spawn zone: Ã˜ {zone:F1} m, flat at Y {Y:F1}  |  "
                     + "{objects} blocking object(s)  |  "
                     + "{blocked_areas} blocked area(s), {open_areas} open area(s)  |  "
                     + "{no_ground_regions} no-ground region(s)  |  "
-                    + "{blocked_area:F1} m² blocked, {no_ground_area:F1} m² no-ground, "
-                    + "{accepted_area:F1} m² accepted \\nsheltered: {sheltered_areas} area(s), "
-                    + "{sheltered_area:F1} m² ({sheltered_per_try:F1}% per try)  |  per try: "
+                    + "{blocked_area:F1} mÂ² blocked, {no_ground_area:F1} mÂ² no-ground, "
+                    + "{accepted_area:F1} mÂ² accepted \\nsheltered: {sheltered_areas} area(s), "
+                    + "{sheltered_area:F1} mÂ² ({sheltered_per_try:F1}% per try)  |  per try: "
                     + "{blocked_per_try:F1}% blocked, {accepted_per_try:F1}% accepted  |  "
                     + "{tries} tries: {blocked_odds:F1}% blocked, {accepted_odds:F1}% accepted",
                 new ConfigDescription(
                     "Text of the summary line drawn under the spawn point line. Placeholders: "
                         + "{zone} (diameter in m), {Y} (the disc's plane height), {objects}, "
                         + "{blocked_areas}, {open_areas}, {no_ground_regions}, {blocked_area}, "
-                        + "{no_ground_area} and {accepted_area} (m²), {blocked_per_try}, "
+                        + "{no_ground_area} and {accepted_area} (mÂ²), {blocked_per_try}, "
                         + "{accepted_per_try}, {blocked_odds} and {accepted_odds} (per cent), "
                         + "{tries}, {sheltered_areas} (areas of open ground no fire reaches the "
-                        + "creature on and its body fits in), {sheltered_area} (m²) and "
-                        + "{creature_burn_area} (m² the "
+                        + "creature on and its body fits in), {sheltered_area} (mÂ²) and "
+                        + "{creature_burn_area} (mÂ² the "
                         + "fires would burn the creature on), {sheltered_per_try} (per cent; the "
                         + "three sheltered values read 'n/a' when no creature could be read). "
                         + "A number takes a format after a colon, e.g. {zone:F1}; an "
