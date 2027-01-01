@@ -1,0 +1,9 @@
+{
+  "name": "SpawnerInspector",
+  "description": "Inspect Valheim spawners: spawn attempts and failure reasons, tried spawn points, spawn zone overlay (open, blocked, buried, burning, sheltered ground), spawn logs, forced spawn points and spawn settings.",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/orax-Valheim-mods",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2333"
+  ]
+}
